@@ -1,0 +1,51 @@
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.csproj.GenerateResource.cache
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.AssemblyInfoInputs.cache
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.AssemblyInfo.cs
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.csproj.CoreCompileInputs.cache
+C:\Users\diaaa\source\repos\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.exe
+C:\Users\diaaa\source\repos\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.deps.json
+C:\Users\diaaa\source\repos\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.runtimeconfig.json
+C:\Users\diaaa\source\repos\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.dll
+C:\Users\diaaa\source\repos\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.pdb
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.dll
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\refint\LinearSystemSolver.dll
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.pdb
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.genruntimeconfig.cache
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\ref\LinearSystemSolver.dll
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.sourcelink.json
+C:\Users\diaaa\source\repos\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.Fraction.resources
+D:\my projects\ALG\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.exe
+D:\my projects\ALG\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.deps.json
+D:\my projects\ALG\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.runtimeconfig.json
+D:\my projects\ALG\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.dll
+D:\my projects\ALG\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.pdb
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.Fraction.resources
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.csproj.GenerateResource.cache
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.GeneratedMSBuildEditorConfig.editorconfig
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.AssemblyInfoInputs.cache
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.AssemblyInfo.cs
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.csproj.CoreCompileInputs.cache
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.sourcelink.json
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.dll
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\refint\LinearSystemSolver.dll
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.pdb
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.genruntimeconfig.cache
+D:\my projects\ALG\LinearSystemSolver\obj\Debug\net8.0-windows\ref\LinearSystemSolver.dll
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.exe
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.deps.json
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.runtimeconfig.json
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.dll
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\bin\Debug\net8.0-windows\LinearSystemSolver.pdb
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.Fraction.resources
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.csproj.GenerateResource.cache
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.GeneratedMSBuildEditorConfig.editorconfig
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.AssemblyInfoInputs.cache
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.AssemblyInfo.cs
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.csproj.CoreCompileInputs.cache
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.sourcelink.json
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.dll
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\refint\LinearSystemSolver.dll
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.pdb
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\LinearSystemSolver.genruntimeconfig.cache
+E:\Mansoura university\CIS - MU\Level 1\Term 2\OOP\Projects\LinearSystemSolver\obj\Debug\net8.0-windows\ref\LinearSystemSolver.dll
